@@ -1,0 +1,45 @@
+# 本机记录、配置和设计草稿
+/.codex/
+/CONTEXT.md
+/lessons.md
+/AGENTS.md
+/design/
+/.idea/
+/.vscode/
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.pfx
+
+# 依赖、生成的文件和外部程序
+node_modules/
+/frontend/dist/
+/build/
+/output/
+/tools/
+*.syso
+*.exe
+*.dll
+*.zip
+
+# 本地样本、转换产物和临时目录
+/test/
+/exports/
+/mock/
+.yinyu-*/
+*.ncm
+*.mflac*
+*.mgg*
+*.qmc*
+*.mp3
+*.flac
+*.ogg
+*.wav
+*.aac
+*.m4a
+*.opus
+*.wma
+*.ape
+*.lrc
