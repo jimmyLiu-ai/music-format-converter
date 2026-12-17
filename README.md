@@ -2,6 +2,10 @@
 
 在 Windows 上，把 NCM、MFLAC 和 MGG 文件一起拖进窗口，选好保存位置，就能按队列批量处理。程序会保留原文件，遇到同名文件也不会覆盖。
 
+**[下载 Windows 64 位便携版（ZIP）](https://github.com/jimmyLiu-ai/music-format-converter/releases/latest/download/MusicFormatConverter-Windows-x64.zip)**　·　[版本说明与校验值](https://github.com/jimmyLiu-ai/music-format-converter/releases/latest)
+
+解压后双击 `音乐格式转换.exe`，无需安装开发工具。请保留随包提供的 `THIRD-PARTY-NOTICES.txt`。便携版不含第三方 QQ 转换工具，使用条件见下表。
+
 | 深色唱片 · 转换队列 | 复古磁带 · 拖入文件 |
 | :---: | :---: |
 | [![深色唱片主题下的混合文件队列](docs/screenshots/vinyl.png)](docs/screenshots/vinyl.png) | [![复古磁带主题下的文件导入界面](docs/screenshots/tape.png)](docs/screenshots/tape.png) |
@@ -29,7 +33,7 @@
 
 ## 在 Windows 上构建
 
-仓库提供源码，不包含安装包或第三方可执行文件。构建需要 Windows x64、[PowerShell 7](https://github.com/PowerShell/PowerShell)、[Go 1.24 或更高版本](https://go.dev/dl/) 和 [Node.js 22 或 24](https://nodejs.org/)。运行时需要 [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。
+如果要修改功能或自行编译，构建需要 Windows x64、[PowerShell 7](https://github.com/PowerShell/PowerShell)、[Go 1.24 或更高版本](https://go.dev/dl/) 和 [Node.js 22 或 24](https://nodejs.org/)。运行时需要 [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 在 PowerShell 7 中运行以下命令。首次构建需要联网获取依赖。
 
