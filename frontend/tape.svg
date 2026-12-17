@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="150" viewBox="0 0 240 150"><rect x="4" y="9" width="232" height="137" rx="10" fill="#191b18"/>
+ <rect x="4" y="5" width="232" height="137" rx="10" fill="#383934" stroke="#22221e" stroke-width="2"/>
+ <rect x="15" y="15" width="210" height="96" rx="7" fill="#eee7d1"/>
+ <path d="M15 44H225V98H15Z" fill="#df5829"/>
+  <path d="M15 80H225V84H15Z" fill="#ffb442"/>
+  <path d="M15 88H225V93H15Z" fill="#572d27"/>
+ <rect x="24" y="21" width="19" height="17" rx="2" fill="#30352c"/><text x="29" y="34" font-family="Arial" font-size="13" font-weight="700" fill="#fffbe8">A</text>
+ <text x="51" y="34" font-family="Arial" font-size="9" letter-spacing="1" font-weight="700" fill="#3a392f">STEREO</text><text x="183" y="35" font-family="Arial" font-size="15" font-weight="900" fill="#39352f">C60</text>
+ <rect x="43" y="44" width="154" height="46" rx="23" fill="#292a28" stroke="#171615" stroke-width="2"/>
+ <g transform="translate(66,67)"><circle r="17.5" fill="#eee8d6"/>
+  <circle r="12" fill="#4a4840"/>
+  <circle r="8.6" fill="#d4c9af"/>
+  <path transform="rotate(0)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(60)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(120)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(180)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(240)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(300)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/></g><g transform="translate(174,67)"><circle r="17.5" fill="#eee8d6"/>
+  <circle r="12" fill="#4a4840"/>
+  <circle r="8.6" fill="#d4c9af"/>
+  <path transform="rotate(0)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(60)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(120)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(180)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(240)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/>
+  <path transform="rotate(300)" d="M-2-14H2V-8H-2Z" fill="#ece6d3"/></g><rect x="92" y="53" width="56" height="28" rx="4" fill="#a7a18d"/>
+ <path d="M95 53h13q4 15 0 28H95Q92 81 92 78V56Q92 53 95 53ZM145 53h-7q-5 15 0 28h7q3 0 3-3V56q0-3-3-3" fill="#463127"/>
+ <path d="M52 141 59 116H181L188 141Z" fill="#484943" stroke="#242521"/>
+ <circle cx="80" cy="131" r="6" fill="#131513"/>
+  <circle cx="80" cy="131" r="3" fill="#aca997"/>
+  <circle cx="160" cy="131" r="6" fill="#131513"/>
+  <circle cx="160" cy="131" r="3" fill="#aca997"/>
+ <g transform="translate(12,13)"><circle r="3.5" fill="#aaa592"/>
+  <path d="M0-2v4M-2 0h4" stroke="#383833"/></g><g transform="translate(228,13)"><circle r="3.5" fill="#aaa592"/>
+  <path d="M0-2v4M-2 0h4" stroke="#383833"/></g><g transform="translate(12,134)"><circle r="3.5" fill="#aaa592"/>
+  <path d="M0-2v4M-2 0h4" stroke="#383833"/></g><g transform="translate(228,134)"><circle r="3.5" fill="#aaa592"/>
+  <path d="M0-2v4M-2 0h4" stroke="#383833"/></g><g transform="translate(120,120)"><circle r="3.5" fill="#aaa592"/>
+  <path d="M0-2v4M-2 0h4" stroke="#383833"/></g></svg>
